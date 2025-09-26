@@ -2,7 +2,7 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Home, User, MessageSquare, Settings, Leaf } from 'lucide-react';
+import { Home, User, MessageSquare, Settings, Leaf, PlusSquare } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import {
   SidebarProvider,
@@ -21,6 +21,7 @@ import { getLoggedInUser } from '@/lib/data';
 
 const navItems = [
   { href: '/', icon: Home, label: 'Home' },
+  { href: '/post', icon: PlusSquare, label: 'Post' },
   { href: '/profile', icon: User, label: 'Profile' },
   { href: '/messages', icon: MessageSquare, label: 'Messages' },
   { href: '/settings', icon: Settings, label: 'Settings' },
