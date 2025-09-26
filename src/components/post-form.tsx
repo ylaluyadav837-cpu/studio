@@ -3,9 +3,8 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
-import { Card, CardContent } from '@/components/ui/card';
 import { getLoggedInUser } from '@/lib/data';
-import { Image as ImageIcon, Send, Gift, HelpCircle, PartyPopper } from 'lucide-react';
+import { Image as ImageIcon, Send, Gift, HelpCircle, PartyPopper, Video } from 'lucide-react';
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs"
 
 export function PostForm() {
@@ -36,9 +35,14 @@ export function PostForm() {
             </div>
         </div>
         <div className="flex justify-between items-center mt-4">
-            <Button variant="ghost" size="icon">
-                <ImageIcon className="h-5 w-5 text-muted-foreground" />
-            </Button>
+            <div className="flex items-center gap-2">
+                <Button variant="ghost" size="icon">
+                    <ImageIcon className="h-5 w-5 text-muted-foreground" />
+                </Button>
+                 <Button variant="ghost" size="icon">
+                    <Video className="h-5 w-5 text-muted-foreground" />
+                </Button>
+            </div>
             <Button>
                 Post <Send className="ml-2 h-4 w-4" />
             </Button>
