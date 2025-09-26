@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "Profile picture for a user",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3ODg5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user2",
+      "description": "Profile picture for another user",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU4NzU5NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user3",
+      "description": "Profile picture for a third user",
+      "imageUrl": "https://images.unsplash.com/photo-1576110598658-096ae24cdb97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc1ODgyMzAzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "post1",
+      "description": "Image for a post about borrowing a drill",
+      "imageUrl": "https://images.unsplash.com/photo-1622044939413-0b829c342434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb3dlciUyMGRyaWxsfGVufDB8fHx8MTc1ODg0Njk5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "power drill"
+    },
+    {
+      "id": "post2",
+      "description": "Image for a post about playing badminton",
+      "imageUrl": "https://images.unsplash.com/photo-1732737915298-ba37d6b1aa55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWRtaW50b24lMjByYWNrZXR8ZW58MHx8fHwxNzU4Nzc1NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "badminton racket"
+    },
+    {
+      "id": "post3",
+      "description": "Image for a post about a homemade meal",
+      "imageUrl": "https://images.unsplash.com/photo-1687704488492-cffe014a1e42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob21lbWFkZSUyMGZvb2R8ZW58MHx8fHwxNzU4ODY2NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "homemade food"
+    },
+    {
+      "id": "user4",
+      "description": "Profile picture for another user",
+      "imageUrl": "https://images.unsplash.com/photo-1484863137850-59afcfe05386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBoYXBweXxlbnwwfHx8fDE3NTg3OTM1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "user5",
+      "description": "Profile picture for another user",
+      "imageUrl": "https://images.unsplash.com/photo-1697667335232-43f20cb68625?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBvdXRzaWRlfGVufDB8fHx8MTc1ODg1MzU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man outside"
+    }
+  ]
 }
