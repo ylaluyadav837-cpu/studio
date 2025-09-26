@@ -32,9 +32,6 @@ export default function ProfilePage() {
                                     <Button>
                                         <Edit className="mr-2 h-4 w-4" /> Edit Profile
                                     </Button>
-                                    <Button variant="outline">
-                                        <UserPlus className="mr-2 h-4 w-4" /> Follow
-                                    </Button>
                                 </div>
                             </div>
                             <div className="flex flex-row sm:flex-col gap-4 text-center">
