@@ -10,6 +10,7 @@ import { ProfileVerification } from './verification-form';
 export default function ProfilePage() {
     const user = getLoggedInUser();
     const userPosts = getMockPosts().filter(p => p.author.id === user.id);
+    const isVerifiedNeighbor = user.isVerified && user.helpfulness > 85;
 
     return (
         <AppLayout>
@@ -24,7 +25,7 @@ export default function ProfilePage() {
                             <div className="flex-1 text-center sm:text-left">
                                 <div className="flex items-center justify-center sm:justify-start gap-2 mb-1">
                                     <h1 className="text-3xl font-bold font-headline">{user.name}</h1>
-                                    {user.isVerified && <CheckCircle className="h-7 w-7 text-primary" />}
+                                    {isVerifiedNeighbor && <CheckCircle className="h-7 w-7 text-accent" />}
                                 </div>
                                 <p className="text-muted-foreground mb-4">{user.bio}</p>
                                 <div className="flex gap-4 justify-center sm:justify-start">

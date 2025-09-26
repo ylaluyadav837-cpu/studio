@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import type { Post } from '@/lib/data';
-import { MessageCircle, Heart, MoreHorizontal, Zap, Gift, HelpCircle, PartyPopper, Share2, MapPin } from 'lucide-react';
+import { MessageCircle, Heart, MoreHorizontal, Zap, Gift, HelpCircle, PartyPopper, Share2, MapPin, CheckCircle } from 'lucide-react';
 
 const typeDetails = {
   Need: { icon: HelpCircle, variant: 'secondary' as const },
@@ -15,6 +15,7 @@ const typeDetails = {
 export function PostCard({ post }: { post: Post }) {
   const details = typeDetails[post.type];
   const TypeIcon = details.icon;
+  const isAuthorVerified = post.author.isVerified && post.author.helpfulness > 85;
 
   return (
     <Card className="overflow-hidden transition-all hover:shadow-lg">
@@ -24,7 +25,10 @@ export function PostCard({ post }: { post: Post }) {
           <AvatarFallback>{post.author.name.charAt(0)}</AvatarFallback>
         </Avatar>
         <div className="flex-1">
-          <p className="font-semibold">{post.author.name}</p>
+          <div className="flex items-center gap-2">
+            <p className="font-semibold">{post.author.name}</p>
+            {isAuthorVerified && <CheckCircle className="h-5 w-5 text-accent" />}
+          </div>
           <div className="flex items-center gap-2 text-xs text-muted-foreground">
             <span>{post.createdAt}</span>
             <span className="flex items-center gap-1">
