@@ -3,7 +3,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { getLoggedInUser, getMockPosts, User } from '@/lib/data';
-import { CheckCircle, Mail, Edit } from 'lucide-react';
+import { CheckCircle, Mail, Edit, UserPlus } from 'lucide-react';
 import { PostCard } from '@/components/post-card';
 import { ProfileVerification } from './verification-form';
 
@@ -30,21 +30,21 @@ export default function ProfilePage() {
                                 <p className="text-muted-foreground mb-4">{user.bio}</p>
                                 <div className="flex gap-4 justify-center sm:justify-start">
                                     <Button>
-                                        <Mail className="mr-2 h-4 w-4" /> Message
+                                        <Edit className="mr-2 h-4 w-4" /> Edit Profile
                                     </Button>
                                     <Button variant="outline">
-                                        <Edit className="mr-2 h-4 w-4" /> Edit Profile
+                                        <UserPlus className="mr-2 h-4 w-4" /> Follow
                                     </Button>
                                 </div>
                             </div>
                             <div className="flex flex-row sm:flex-col gap-4 text-center">
                                 <div className="p-4 rounded-lg bg-muted">
-                                    <p className="text-2xl font-bold">{user.rating}</p>
-                                    <p className="text-sm text-muted-foreground">Rating</p>
+                                    <p className="text-2xl font-bold">1.2k</p>
+                                    <p className="text-sm text-muted-foreground">Followers</p>
                                 </div>
                                 <div className="p-4 rounded-lg bg-muted">
-                                    <p className="text-2xl font-bold">{user.helpfulness}%</p>
-                                    <p className="text-sm text-muted-foreground">Helpfulness</p>
+                                    <p className="text-2xl font-bold">150</p>
+                                    <p className="text-sm text-muted-foreground">Following</p>
                                 </div>
                             </div>
                         </div>
