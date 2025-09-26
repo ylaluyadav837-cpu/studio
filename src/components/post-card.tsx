@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import type { Post } from '@/lib/data';
-import { MessageCircle, Heart, MoreHorizontal, Zap, Gift, HelpCircle, PartyPopper } from 'lucide-react';
+import { MessageCircle, Heart, MoreHorizontal, Zap, Gift, HelpCircle, PartyPopper, Share2 } from 'lucide-react';
 
 const typeDetails = {
   Need: { icon: HelpCircle, variant: 'secondary' as const },
@@ -60,6 +60,10 @@ export function PostCard({ post }: { post: Post }) {
         <Button variant="ghost" className="flex-1 flex items-center gap-2 text-muted-foreground hover:text-foreground">
           <MessageCircle className="h-5 w-5" />
           <span>Comment ({post.comments.length})</span>
+        </Button>
+        <Button variant="ghost" className="flex-1 flex items-center gap-2 text-muted-foreground hover:text-foreground">
+            <Share2 className="h-5 w-5" />
+            <span>Share</span>
         </Button>
         <Button variant="ghost" className="flex-1 flex items-center gap-2 text-accent-foreground hover:bg-accent/50">
           <Zap className="h-5 w-5 text-accent" />
