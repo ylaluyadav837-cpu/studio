@@ -22,8 +22,10 @@ export type Post = {
   imageUrl?: string;
   imageHint?: string;
   createdAt: string;
+  distance: string;
   comments: Comment[];
   isBoosted: boolean;
+  location: { top: string; left: string; };
 };
 
 export type Comment = {
@@ -110,8 +112,10 @@ export const posts: Post[] = [
     imageUrl: getImage('post1')?.imageUrl,
     imageHint: getImage('post1')?.imageHint,
     createdAt: '3 hours ago',
+    distance: '150 meters away',
     comments: comments,
     isBoosted: true,
+    location: { top: '30%', left: '40%' },
   },
   {
     id: 'post-2',
@@ -121,8 +125,10 @@ export const posts: Post[] = [
     imageUrl: getImage('post2')?.imageUrl,
     imageHint: getImage('post2')?.imageHint,
     createdAt: '8 hours ago',
+    distance: '600 meters away',
     comments: [],
     isBoosted: false,
+    location: { top: '65%', left: '60%' },
   },
   {
     id: 'post-3',
@@ -132,8 +138,10 @@ export const posts: Post[] = [
     imageUrl: getImage('post3')?.imageUrl,
     imageHint: getImage('post3')?.imageHint,
     createdAt: '1 day ago',
+    distance: '0.8 km away',
     comments: [],
     isBoosted: false,
+    location: { top: '50%', left: '20%' },
   },
 ];
 

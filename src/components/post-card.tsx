@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import type { Post } from '@/lib/data';
-import { MessageCircle, Heart, MoreHorizontal, Zap, Gift, HelpCircle, PartyPopper, Share2 } from 'lucide-react';
+import { MessageCircle, Heart, MoreHorizontal, Zap, Gift, HelpCircle, PartyPopper, Share2, MapPin } from 'lucide-react';
 
 const typeDetails = {
   Need: { icon: HelpCircle, variant: 'secondary' as const },
@@ -25,7 +25,13 @@ export function PostCard({ post }: { post: Post }) {
         </Avatar>
         <div className="flex-1">
           <p className="font-semibold">{post.author.name}</p>
-          <p className="text-xs text-muted-foreground">{post.createdAt}</p>
+          <div className="flex items-center gap-2 text-xs text-muted-foreground">
+            <span>{post.createdAt}</span>
+            <span className="flex items-center gap-1">
+                <MapPin className="h-3 w-3" />
+                {post.distance}
+            </span>
+          </div>
         </div>
         <div className="flex items-center gap-2">
             <Badge variant={details.variant} className="capitalize">
