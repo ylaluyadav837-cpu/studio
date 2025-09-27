@@ -6,6 +6,7 @@ import { getLoggedInUser, getMockPosts, User } from '@/lib/data';
 import { CheckCircle, Mail, Edit, UserPlus } from 'lucide-react';
 import { PostCard } from '@/components/post-card';
 import { ProfileVerification } from './verification-form';
+import { ThemeToggle } from '@/components/theme-toggle';
 
 export default function ProfilePage() {
     const user = getLoggedInUser();
@@ -32,6 +33,7 @@ export default function ProfilePage() {
                                     <Button>
                                         <Edit className="mr-2 h-4 w-4" /> Edit Profile
                                     </Button>
+                                    <ThemeToggle />
                                 </div>
                             </div>
                             <div className="flex flex-row sm:flex-col gap-4 text-center">
