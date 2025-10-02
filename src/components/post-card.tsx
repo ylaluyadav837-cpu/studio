@@ -1,4 +1,6 @@
+
 import Image from 'next/image';
+import Link from 'next/link';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/ui/card';
@@ -20,13 +22,15 @@ export function PostCard({ post }: { post: Post }) {
   return (
     <Card className="overflow-hidden transition-all hover:shadow-lg">
       <CardHeader className="flex flex-row items-center gap-4 p-4">
-        <Avatar className="h-11 w-11 border-2 border-primary/50">
-          <AvatarImage src={post.author.avatarUrl} alt={post.author.name} />
-          <AvatarFallback>{post.author.name.charAt(0)}</AvatarFallback>
-        </Avatar>
+        <Link href={`/profile/${post.author.id}`}>
+          <Avatar className="h-11 w-11 border-2 border-primary/50">
+            <AvatarImage src={post.author.avatarUrl} alt={post.author.name} />
+            <AvatarFallback>{post.author.name.charAt(0)}</AvatarFallback>
+          </Avatar>
+        </Link>
         <div className="flex-1">
           <div className="flex items-center gap-2">
-            <p className="font-semibold">{post.author.name}</p>
+             <Link href={`/profile/${post.author.id}`} className="font-semibold hover:underline">{post.author.name}</Link>
             {isAuthorVerified && <CheckCircle className="h-5 w-5 text-accent" />}
           </div>
           <div className="flex items-center gap-2 text-xs text-muted-foreground">
